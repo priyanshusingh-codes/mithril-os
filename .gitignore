@@ -1,0 +1,9 @@
+# generated build files
+/build/
+
+# compiled object files
+*.o
+
+# Executable files
+*.elf
+*.bin
